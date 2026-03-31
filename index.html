@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>David Akpan | Professional Web Developer</title>
+  <meta name="description" content="David Akpan — Professional Web Developer in Nigeria. Custom websites, e-commerce stores, SEO and more. Fast, modern, mobile-first." />
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================== BACK TO TOP ===================== -->
+<button id="backToTop" aria-label="Back to top">&#8593;</button>
+
+<!-- ===================== NAVBAR ===================== -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">David<span>.</span></a>
+
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#languages">Tech Stack</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#booking" class="nav-cta-btn">Book Now</a></li>
+  </ul>
+
+  <button class="hamburger" id="hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true">
+  <button class="mobile-close" id="mobileClose" aria-label="Close menu">&times;</button>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#projects">Projects</a>
+  <a href="#languages">Tech Stack</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#faq">FAQ</a>
+  <a href="#booking">Book a Call</a>
+</div>
+
+<!-- ===================== HERO SLIDER ===================== -->
+<section id="hero">
+
+  <!-- SLIDE 1 — Developer at work -->
+  <div class="hero-slide slide-1 active">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1600&q=80&fit=crop" alt="Web developer coding on laptop" loading="eager" />
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-geo"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Available for Projects &mdash; 2025</div>
+      <h1>I Build Websites<br>That <em>Convert</em><br>Visitors to Clients</h1>
+      <p>Professional web development with precision design, blazing speed, and results that drive real business growth.</p>
+      <div class="hero-actions">
+        <a href="#booking" class="btn-primary">Start Your Project</a>
+        <a href="#projects" class="btn-outline-white">View My Work</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 2 — Design / UI work -->
+  <div class="hero-slide slide-2">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=1600&q=80&fit=crop" alt="Modern web design on screen" loading="lazy" />
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-geo"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Full-Stack Web Developer</div>
+      <h1>Modern, Fast &amp;<br><em>Mobile-First</em><br>Web Solutions</h1>
+      <p>Every pixel crafted with intention. Every line of code optimised for performance. Your brand deserves nothing less.</p>
+      <div class="hero-actions">
+        <a href="#services" class="btn-primary">Explore Services</a>
+        <a href="#why-website" class="btn-outline-white">Why You Need a Site</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 3 — Business growth -->
+  <div class="hero-slide slide-3">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1600&q=80&fit=crop" alt="Business growth and analytics" loading="lazy" />
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-geo"></div>
+    <div class="hero-content">
+      <div class="hero-badge">100+ Websites Delivered</div>
+      <h1>Your Online Presence<br>Is Your <em>Greatest</em><br>Business Asset</h1>
+      <p>From landing pages to full e-commerce platforms, I deliver digital experiences that stand out and scale up.</p>
+      <div class="hero-actions">
+        <a href="#booking" class="btn-primary">Get a Free Quote</a>
+        <a href="#reviews" class="btn-outline-white">Read Client Reviews</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Arrows -->
+  <button class="hero-arrow hero-prev" id="heroPrev" aria-label="Previous slide">&#8592;</button>
+  <button class="hero-arrow hero-next" id="heroNext" aria-label="Next slide">&#8594;</button>
+
+  <!-- Dots -->
+  <div class="hero-dots" id="heroDots">
+    <button class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
+    <button class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
+    <button class="hero-dot" data-slide="2" aria-label="Slide 3"></button>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="scroll-line-wrap">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section id="about" class="section section--white">
+
+  <div class="about-img-wrap" data-aos="fade-right">
+    <div class="about-img-frame">
+      <img src="https://images.unsplash.com/photo-1603468620905-8de7d86b781e?w=800&q=80&fit=crop&crop=top" alt="David Akpan — Web Developer" loading="lazy" />
+    </div>
+    <div class="about-corner-frame">
+      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400&q=80&fit=crop" alt="Code on screen" loading="lazy" />
+    </div>
+    <div class="about-exp-badge">
+      <strong>5+</strong>
+      <span>Years Experience</span>
+    </div>
+  </div>
+
+  <div class="about-text" data-aos="fade-left" data-aos-delay="120">
+    <span class="tag">Who I Am</span>
+    <h2 class="section-title">Crafting Digital Experiences That Mean Business</h2>
+    <div class="red-line"></div>
+    <p>I'm David Akpan, a professional web developer based in Nigeria, specialising in building high-performance, visually striking websites that help businesses grow online. I combine clean code with sharp design thinking to deliver results that last.</p>
+    <p>Whether you're a startup building your first digital presence or an established brand ready for a full redesign, I bring technical excellence and creative precision to every project I take on.</p>
+    <div class="skill-chips">
+      <span class="chip">HTML5 / CSS3</span>
+      <span class="chip">JavaScript</span>
+      <span class="chip">React.js</span>
+      <span class="chip">Node.js</span>
+      <span class="chip">PHP</span>
+      <span class="chip">WordPress</span>
+      <span class="chip">UI/UX Design</span>
+      <span class="chip">SEO</span>
+    </div>
+    <div style="margin-top:2rem">
+      <a href="#booking" class="btn-primary">Work With Me</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WHY YOU NEED A WEBSITE ===================== -->
+<section id="why-website" class="section section--dark" data-aos="fade-up">
+  <div class="why-intro">
+    <span class="tag tag--light">The Business Case</span>
+    <h2 class="section-title section-title--white">Why Every Business Needs a Professional Website</h2>
+    <p class="section-sub section-sub--light">The internet never closes. Your website works 24/7 to build credibility, generate leads, and turn visitors into paying customers.</p>
+  </div>
+
+  <div class="why-grid" data-aos="fade-up" data-aos-delay="100">
+    <div class="why-card">
+      <div class="why-num">01</div>
+      <div class="why-icon">&#127760;</div>
+      <h3>24/7 Online Presence</h3>
+      <p>Your website never sleeps. Customers can find you, read about you, and contact you at any hour — even while you rest.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-num">02</div>
+      <div class="why-icon">&#128200;</div>
+      <h3>Credibility &amp; Trust</h3>
+      <p>81% of shoppers research online before buying. A professional website instantly establishes authority and wins trust before a single word is spoken.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-num">03</div>
+      <div class="why-icon">&#128269;</div>
+      <h3>Google Discoverability</h3>
+      <p>Appear in search results when potential clients look for your services. SEO-optimised sites attract targeted, high-intent traffic daily.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-num">04</div>
+      <div class="why-icon">&#127775;</div>
+      <h3>Beat the Competition</h3>
+      <p>Your competitors already have websites. A superior, faster, better-designed site is how you win customers who are comparing options.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-num">05</div>
+      <div class="why-icon">&#128241;</div>
+      <h3>Reach Any Audience</h3>
+      <p>Expand beyond word-of-mouth. A website lets you reach customers locally, nationally, or globally without increasing your marketing budget.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-num">06</div>
+      <div class="why-icon">&#128176;</div>
+      <h3>Generate More Revenue</h3>
+      <p>Websites with clear calls-to-action, booking forms, and product pages directly convert visitors into revenue automatically.</p>
+    </div>
+  </div>
+
+  <div class="cta-bar cta-bar--dark" data-aos="fade-up" data-aos-delay="150">
+    <p>Ready to take your business online? <span>Let's build something remarkable together.</span></p>
+    <a href="#booking" class="btn-primary">Get Started Today</a>
+  </div>
+</section>
+
+<!-- ===================== SERVICES ===================== -->
+<section id="services" class="section section--white" data-aos="fade-up">
+  <div class="services-head">
+    <div>
+      <span class="tag">What I Offer</span>
+      <h2 class="section-title">Services Built Around Your Goals</h2>
+    </div>
+    <div>
+      <p class="section-sub">Every project is custom-built from scratch. No templates, no shortcuts. Just clean, powerful code designed to make your business thrive online.</p>
+      <div style="margin-top:1.5rem">
+        <a href="#booking" class="btn-outline-red">Discuss Your Project</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="services-grid" data-aos="fade-up" data-aos-delay="100">
+    <div class="service-card">
+      <div class="svc-icon">&#128187;</div>
+      <h3>Custom Website Design</h3>
+      <p>Bespoke, pixel-perfect websites built from scratch that capture your brand identity and convert visitors into clients.</p>
+      <div class="svc-price">Starting from &#8358;50,000</div>
+    </div>
+    <div class="service-card">
+      <div class="svc-icon">&#128722;</div>
+      <h3>E-Commerce Stores</h3>
+      <p>Full-featured online stores with payment integration, inventory management, and customer dashboards that sell 24/7.</p>
+      <div class="svc-price">Starting from &#8358;120,000</div>
+    </div>
+    <div class="service-card">
+      <div class="svc-icon">&#128241;</div>
+      <h3>Mobile-First Responsive</h3>
+      <p>Sites that look flawless and function perfectly on every device, from the latest smartphone to desktop monitors.</p>
+      <div class="svc-price">Included in all projects</div>
+    </div>
+    <div class="service-card">
+      <div class="svc-icon">&#128269;</div>
+      <h3>SEO Optimisation</h3>
+      <p>Rank higher on Google with technical SEO, on-page optimisation, and structured data that drives organic traffic.</p>
+      <div class="svc-price">Starting from &#8358;30,000/mo</div>
+    </div>
+    <div class="service-card">
+      <div class="svc-icon">&#9881;</div>
+      <h3>Website Maintenance</h3>
+      <p>Ongoing support, security updates, performance monitoring, and content updates to keep your site running perfectly.</p>
+      <div class="svc-price">Starting from &#8358;15,000/mo</div>
+    </div>
+    <div class="service-card">
+      <div class="svc-icon">&#127775;</div>
+      <h3>UI/UX &amp; Branding</h3>
+      <p>Complete brand identity design including logo, colour palette, typography, and a design system that scales with you.</p>
+      <div class="svc-price">Starting from &#8358;40,000</div>
+    </div>
+  </div>
+
+  <div class="cta-bar" data-aos="fade-up" data-aos-delay="150">
+    <p>Not sure which service you need? <span>Book a free 30-minute consultation.</span></p>
+    <a href="#booking" class="btn-primary">Book Free Consultation</a>
+  </div>
+</section>
+
+<!-- ===================== PROJECTS ===================== -->
+<section id="projects" class="section section--off" data-aos="fade-up">
+  <div class="projects-head">
+    <div>
+      <span class="tag">My Work</span>
+      <h2 class="section-title">Projects That Deliver Results</h2>
+    </div>
+    <a href="#booking" class="btn-primary">Start Your Project</a>
+  </div>
+
+  <div class="projects-grid">
+
+    <div class="project-card" data-aos="fade-up" data-aos-delay="50">
+      <div class="project-thumb">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=700&q=80&fit=crop" alt="Fashion boutique e-commerce" loading="lazy" />
+        <div class="project-overlay">
+          <a href="#booking">View Case Study</a>
+          <a href="#booking">Get Similar</a>
+        </div>
+      </div>
+      <div class="project-info">
+        <div class="proj-tags"><span class="proj-tag">E-Commerce</span><span class="proj-tag">React</span></div>
+        <h3>Lagos Fashion Boutique</h3>
+        <p>Full e-commerce platform with Paystack integration. 340% increase in online sales within 3 months.</p>
+      </div>
+    </div>
+
+    <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+      <div class="project-thumb">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=700&q=80&fit=crop" alt="Fintech dashboard" loading="lazy" />
+        <div class="project-overlay">
+          <a href="#booking">View Case Study</a>
+          <a href="#booking">Get Similar</a>
+        </div>
+      </div>
+      <div class="project-info">
+        <div class="proj-tags"><span class="proj-tag">SaaS</span><span class="proj-tag">Next.js</span></div>
+        <h3>Fintech SaaS Platform</h3>
+        <p>Dashboard and landing page for a payments startup. 2.4s load time, 98/100 Lighthouse score.</p>
+      </div>
+    </div>
+
+    <div class="project-card" data-aos="fade-up" data-aos-delay="150">
+      <div class="project-thumb">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80&fit=crop" alt="Restaurant website" loading="lazy" />
+        <div class="project-overlay">
+          <a href="#booking">View Case Study</a>
+          <a href="#booking">Get Similar</a>
+        </div>
+      </div>
+      <div class="project-info">
+        <div class="proj-tags"><span class="proj-tag">WordPress</span><span class="proj-tag">Booking</span></div>
+        <h3>Premium Restaurant</h3>
+        <p>Reservation system, online menu, gallery. 180% rise in table bookings compared to previous year.</p>
+      </div>
+    </div>
+
+    <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+      <div class="project-thumb">
+        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=700&q=80&fit=crop" alt="Business consultancy website" loading="lazy" />
+        <div class="project-overlay">
+          <a href="#booking">View Case Study</a>
+          <a href="#booking">Get Similar</a>
+        </div>
+      </div>
+      <div class="project-info">
+        <div class="proj-tags"><span class="proj-tag">Corporate</span><span class="proj-tag">SEO</span></div>
+        <h3>Business Consultancy</h3>
+        <p>Authoritative corporate website with blog and lead funnel. First-page Google ranking in 60 days.</p>
+      </div>
+    </div>
+
+    <div class="project-card" data-aos="fade-up" data-aos-delay="250">
+      <div class="project-thumb">
+        <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=700&q=80&fit=crop" alt="Medical clinic portal" loading="lazy" />
+        <div class="project-overlay">
+          <a href="#booking">View Case Study</a>
+          <a href="#booking">Get Similar</a>
+        </div>
+      </div>
+      <div class="project-info">
+        <div class="proj-tags"><span class="proj-tag">Healthcare</span><span class="proj-tag">Portal</span></div>
+        <h3>Medical Clinic Portal</h3>
+        <p>Patient portal with appointment booking, prescription management, and secure data handling.</p>
+      </div>
+    </div>
+
+    <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+      <div class="project-thumb">
+        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=700&q=80&fit=crop" alt="Real estate listings" loading="lazy" />
+        <div class="project-overlay">
+          <a href="#booking">View Case Study</a>
+          <a href="#booking">Get Similar</a>
+        </div>
+      </div>
+      <div class="project-info">
+        <div class="proj-tags"><span class="proj-tag">Real Estate</span><span class="proj-tag">Search</span></div>
+        <h3>Real Estate Listings Platform</h3>
+        <p>Property search with map integration, mortgage calculator, and agent contact system.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="cta-bar" data-aos="fade-up" style="margin-top:3.5rem">
+    <p>Have a project in mind? <span>Let's bring your vision to life.</span></p>
+    <a href="#booking" class="btn-primary">Discuss My Project</a>
+  </div>
+</section>
+
+<!-- ===================== COUNTER ===================== -->
+<section id="counter" class="section--red" data-aos="fade-up">
+  <div class="counter-wrap">
+    <div class="counter-text">
+      <h2>Ready to Build Your First Website?</h2>
+      <p>Join hundreds of business owners who have already transformed their businesses with a professional website. Use the starter code below and let's begin building.</p>
+      <div class="promo-box">
+        <span class="promo-code" id="promoCode">DAVID-FIRST-WEB</span>
+        <button class="copy-btn" id="copyBtn" onclick="copyCode()">Copy Code</button>
+      </div>
+      <a href="#booking" class="btn-white">Use Code &amp; Book Now</a>
+    </div>
+
+    <div class="counter-stats">
+      <div class="counter-stat">
+        <div class="c-num"><span class="count" data-target="100">0</span><span>+</span></div>
+        <p>Websites Delivered</p>
+      </div>
+      <div class="counter-stat">
+        <div class="c-num"><span class="count" data-target="5">0</span><span>+</span></div>
+        <p>Years Experience</p>
+      </div>
+      <div class="counter-stat">
+        <div class="c-num"><span class="count" data-target="98">0</span><span>%</span></div>
+        <p>Client Satisfaction</p>
+      </div>
+      <div class="counter-stat">
+        <div class="c-num"><span class="count" data-target="47">0</span><span>+</span></div>
+        <p>Repeat Clients</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TECH STACK / LANGUAGES ===================== -->
+<section id="languages" class="section section--dark" data-aos="fade-up">
+  <div class="lang-intro">
+    <div>
+      <span class="tag tag--light">My Tech Arsenal</span>
+      <h2 class="section-title section-title--white">Powerful Technologies,<br>Precision Execution</h2>
+    </div>
+    <div>
+      <p class="section-sub section-sub--light">I work with the most in-demand, battle-tested technologies to build websites and applications that are fast, secure, and scalable.</p>
+      <div style="margin-top:1.5rem">
+        <a href="#booking" class="btn-primary">Build With These Technologies</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="lang-grid" data-aos="fade-up" data-aos-delay="100">
+    <div class="lang-card">
+      <img class="lang-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" loading="lazy" />
+      <div class="lang-name">HTML5</div>
+      <div class="lang-level">Expert</div>
+      <div class="lang-bar-track"><div class="lang-bar-fill" data-width="97"></div></div>
+    </div>
+    <div class="lang-card">
+      <img class="lang-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" loading="lazy" />
+      <div class="lang-name">CSS3</div>
+      <div class="lang-level">Expert</div>
+      <div class="lang-bar-track"><div class="lang-bar-fill" data-width="95"></div></div>
+    </div>
+    <div class="lang-card">
+      <img class="lang-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" loading="lazy" />
+      <div class="lang-name">JavaScript</div>
+      <div class="lang-level">Expert</div>
+      <div class="lang-bar-track"><div class="lang-bar-fill" data-width="93"></div></div>
+    </div>
+    <div class="lang-card">
+      <img class="lang-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" loading="lazy" />
+      <div class="lang-name">React.js</div>
+      <div class="lang-level">Advanced</div>
+      <div class="lang-bar-track"><div class="lang-bar-fill" data-width="88"></div></div>
+    </div>
+    <div class="lang-card">
+      <img class="lang-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" loading="lazy" />
+      <div class="lang-name">Node.js</div>
+      <div class="lang-level">Advanced</div>
+      <div class="lang-bar-track"><div class="lang-bar-fill" data-width="82"></div></div>
+    </div>
+    <div class="lang-card">
+      <img class="lang-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" loading="lazy" />
+      <div class="lang-name">PHP</div>
+      <div class="lang-level">Advanced</div>
+      <div class="lang-bar-track"><div class="lang-bar-fill" data-width="85"></div></div>
+    </div>
+    <div class="lang-card">
+      <img class="lang-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg" alt="WordPress" loading="lazy" />
+      <div class="lang-name">WordPress</div>
+      <div class="lang-level">Expert</div>
+      <div class="lang-bar-track"><div class="lang-bar-fill" data-width="94"></div></div>
+    </div>
+    <div class="lang-card">
+      <img class="lang-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" loading="lazy" />
+      <div class="lang-name">MySQL</div>
+      <div class="lang-level">Advanced</div>
+      <div class="lang-bar-track"><div class="lang-bar-fill" data-width="80"></div></div>
+    </div>
+    <div class="lang-card">
+      <img class="lang-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" loading="lazy" />
+      <div class="lang-name">Git / GitHub</div>
+      <div class="lang-level">Advanced</div>
+      <div class="lang-bar-track"><div class="lang-bar-fill" data-width="87"></div></div>
+    </div>
+    <div class="lang-card">
+      <img class="lang-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" loading="lazy" />
+      <div class="lang-name">Figma</div>
+      <div class="lang-level">Proficient</div>
+      <div class="lang-bar-track"><div class="lang-bar-fill" data-width="78"></div></div>
+    </div>
+    <div class="lang-card">
+      <img class="lang-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" loading="lazy" />
+      <div class="lang-name">Next.js</div>
+      <div class="lang-level">Advanced</div>
+      <div class="lang-bar-track"><div class="lang-bar-fill" data-width="83"></div></div>
+    </div>
+    <div class="lang-card">
+      <img class="lang-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" alt="Tailwind CSS" loading="lazy" />
+      <div class="lang-name">Tailwind CSS</div>
+      <div class="lang-level">Expert</div>
+      <div class="lang-bar-track"><div class="lang-bar-fill" data-width="92"></div></div>
+    </div>
+  </div>
+
+  <div class="cta-bar cta-bar--dark" style="margin-top:3.5rem" data-aos="fade-up">
+    <p>Not sure which tech stack suits your project? <span>Let's talk.</span></p>
+    <a href="#booking" class="btn-primary">Schedule a Free Call</a>
+  </div>
+</section>
+
+<!-- ===================== PROCESS ===================== -->
+<section id="process" class="section section--white" data-aos="fade-up">
+  <div class="process-header">
+    <span class="tag">How It Works</span>
+    <h2 class="section-title">My 4-Step Process</h2>
+    <p class="section-sub" style="margin:0 auto">From first conversation to final launch, every step is structured to deliver quality and clarity.</p>
+  </div>
+
+  <div class="process-steps" data-aos="fade-up" data-aos-delay="120">
+    <div class="p-step">
+      <div class="p-step-num">01</div>
+      <h3>Discovery Call</h3>
+      <p>We discuss your goals, audience, timeline, and budget. I ask the right questions to understand exactly what you need.</p>
+    </div>
+    <div class="p-step">
+      <div class="p-step-num">02</div>
+      <h3>Design &amp; Plan</h3>
+      <p>I create wireframes, select fonts and colours, and present a design direction for your approval before coding begins.</p>
+    </div>
+    <div class="p-step">
+      <div class="p-step-num">03</div>
+      <h3>Build &amp; Test</h3>
+      <p>Full development with weekly updates. Rigorous cross-browser, cross-device testing before you see the final product.</p>
+    </div>
+    <div class="p-step">
+      <div class="p-step-num">04</div>
+      <h3>Launch &amp; Support</h3>
+      <p>We go live together. Full handover training, documentation, and 30 days of free post-launch support included.</p>
+    </div>
+  </div>
+
+  <div class="cta-bar" style="margin-top:4rem" data-aos="fade-up">
+    <p>Ready to begin? <span>Book your discovery call today — it's completely free.</span></p>
+    <a href="#booking" class="btn-primary">Book Discovery Call</a>
+  </div>
+</section>
+
+<!-- ===================== REVIEWS ===================== -->
+<section id="reviews" class="section section--off" data-aos="fade-up">
+  <div class="reviews-head">
+    <div>
+      <span class="tag">Client Reviews</span>
+      <h2 class="section-title">What Clients Say</h2>
+    </div>
+    <div class="agg-score">
+      <div class="big-num">4.9</div>
+      <div class="stars-row">
+        <span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span>
+        <span class="star">&#9733;</span><span class="star">&#9733;</span>
+      </div>
+      <small>Based on 80+ Google reviews</small>
+    </div>
+  </div>
+
+  <div class="reviews-grid">
+
+    <div class="review-card" data-aos="fade-up" data-aos-delay="50">
+      <div class="review-top">
+        <div class="reviewer">
+          <div class="r-avatar">
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=100&q=80&fit=crop&crop=face" alt="Amara Okonkwo" loading="lazy" />
+          </div>
+          <div><h4>Amara Okonkwo</h4><span>Fashion Designer, Lagos</span></div>
+        </div>
+        <div class="g-badge"><div class="g-circle">G</div><span>Google</span></div>
+      </div>
+      <div class="r-stars"><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span></div>
+      <p class="review-text">David built our e-commerce store from scratch and the results have been outstanding. Our sales tripled in the first two months. He understood exactly what we needed and delivered beyond our expectations. Professional, fast, and incredibly talented.</p>
+      <div class="review-date">2 weeks ago</div>
+    </div>
+
+    <div class="review-card" data-aos="fade-up" data-aos-delay="100">
+      <div class="review-top">
+        <div class="reviewer">
+          <div class="r-avatar">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80&fit=crop&crop=face" alt="Chukwuemeka Eze" loading="lazy" />
+          </div>
+          <div><h4>Chukwuemeka Eze</h4><span>CEO, TechBridge Nigeria</span></div>
+        </div>
+        <div class="g-badge"><div class="g-circle">G</div><span>Google</span></div>
+      </div>
+      <div class="r-stars"><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span></div>
+      <p class="review-text">Absolutely exceptional work. Our website now ranks on the first page of Google for our main keywords. David's attention to detail and technical knowledge is unmatched. He communicates clearly throughout the entire process. Highly recommended!</p>
+      <div class="review-date">1 month ago</div>
+    </div>
+
+    <div class="review-card" data-aos="fade-up" data-aos-delay="150">
+      <div class="review-top">
+        <div class="reviewer">
+          <div class="r-avatar">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80&fit=crop&crop=face" alt="Ngozi Bello" loading="lazy" />
+          </div>
+          <div><h4>Ngozi Bello</h4><span>Restaurant Owner, Abuja</span></div>
+        </div>
+        <div class="g-badge"><div class="g-circle">G</div><span>Google</span></div>
+      </div>
+      <div class="r-stars"><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span></div>
+      <p class="review-text">Our restaurant website looks absolutely stunning. The online reservation system works flawlessly and we've seen a massive increase in bookings. Worth every naira. He even trained our staff on how to manage the site. Five stars!</p>
+      <div class="review-date">6 weeks ago</div>
+    </div>
+
+    <div class="review-card" data-aos="fade-up" data-aos-delay="200">
+      <div class="review-top">
+        <div class="reviewer">
+          <div class="r-avatar">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80&fit=crop&crop=face" alt="Tunde Ibidapo" loading="lazy" />
+          </div>
+          <div><h4>Tunde Ibidapo</h4><span>Medical Director, PHC Clinic</span></div>
+        </div>
+        <div class="g-badge"><div class="g-circle">G</div><span>Google</span></div>
+      </div>
+      <div class="r-stars"><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span></div>
+      <p class="review-text">David delivered our patient portal on time and within budget. The design is clean, professional, and our patients find it very easy to use. His knowledge of healthcare requirements was impressive. I would not hesitate to work with him again.</p>
+      <div class="review-date">2 months ago</div>
+    </div>
+
+    <div class="review-card" data-aos="fade-up" data-aos-delay="250">
+      <div class="review-top">
+        <div class="reviewer">
+          <div class="r-avatar">
+            <img src="https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=100&q=80&fit=crop&crop=face" alt="Fatima Aliyu" loading="lazy" />
+          </div>
+          <div><h4>Fatima Aliyu</h4><span>Real Estate Agent, PH</span></div>
+        </div>
+        <div class="g-badge"><div class="g-circle">G</div><span>Google</span></div>
+      </div>
+      <div class="r-stars"><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span></div>
+      <p class="review-text">My property listings website is beyond what I imagined. Clients compliment it constantly. David built a custom search system with map integration that sets us apart from every competitor. Incredibly gifted developer and a genuine pleasure to work with.</p>
+      <div class="review-date">3 months ago</div>
+    </div>
+
+    <div class="review-card" data-aos="fade-up" data-aos-delay="300">
+      <div class="review-top">
+        <div class="reviewer">
+          <div class="r-avatar">
+            <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=100&q=80&fit=crop&crop=face" alt="Kelechi Mgbemena" loading="lazy" />
+          </div>
+          <div><h4>Kelechi Mgbemena</h4><span>E-commerce Entrepreneur</span></div>
+        </div>
+        <div class="g-badge"><div class="g-circle">G</div><span>Google</span></div>
+      </div>
+      <div class="r-stars"><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span></div>
+      <p class="review-text">I've worked with three web developers before David. None came close to his level of quality, communication, and reliability. He built my entire online store in two weeks and the after-launch support was incredible. The standard all others should aspire to.</p>
+      <div class="review-date">3 months ago</div>
+    </div>
+
+  </div>
+
+  <div class="cta-bar" style="margin-top:3.5rem" data-aos="fade-up">
+    <p>Join our growing list of satisfied clients. <span>Your success story starts here.</span></p>
+    <a href="#booking" class="btn-primary">Start Your Project</a>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section id="faq" class="section section--white" data-aos="fade-up">
+  <div class="faq-wrap">
+    <div>
+      <span class="tag">Common Questions</span>
+      <h2 class="section-title">Frequently Asked<br>Questions</h2>
+      <p class="section-sub" style="margin-bottom:2.5rem">Everything you need to know before we work together. Still have a question? Send me a message on WhatsApp.</p>
+
+      <div class="faq-item">
+        <div class="faq-q">How long does it take to build a website?<span class="faq-icon">+</span></div>
+        <div class="faq-a">A standard business website typically takes 7 to 14 days. E-commerce stores and complex platforms can take 3 to 6 weeks. I always provide a clear timeline before we begin, and I stick to it.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How much does a website cost?<span class="faq-icon">+</span></div>
+        <div class="faq-a">Pricing depends on complexity and features. A simple business website starts at &#8358;50,000. E-commerce platforms start at &#8358;120,000. I provide a full, transparent quote after our free consultation with no hidden fees.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Will my website work on mobile phones?<span class="faq-icon">+</span></div>
+        <div class="faq-a">Absolutely. Every website I build is fully responsive and mobile-first. It will look and function perfectly on smartphones, tablets, laptops, and desktop monitors. I test on multiple real devices before delivery.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do you offer maintenance after launch?<span class="faq-icon">+</span></div>
+        <div class="faq-a">Yes. All projects come with 30 days of free post-launch support. After that, I offer affordable monthly maintenance packages covering security updates, backups, content updates, and performance monitoring.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can you redesign my existing website?<span class="faq-icon">+</span></div>
+        <div class="faq-a">Yes, redesigns are one of my specialities. I analyse your current site, identify improvements, and deliver a modernised version that dramatically improves design, speed, and conversion rates.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do you handle domain and hosting?<span class="faq-icon">+</span></div>
+        <div class="faq-a">Yes. I can recommend, set up, and manage domain registration and web hosting on your behalf. I'll explain all options and costs clearly so you remain fully in control of your online assets.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How do I pay for the project?<span class="faq-icon">+</span></div>
+        <div class="faq-a">I work with a 50% deposit before work begins and 50% on completion and approval. I accept bank transfer, Paystack, and other secure payment methods. You only pay the balance when completely satisfied.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What information do I need to provide?<span class="faq-icon">+</span></div>
+        <div class="faq-a">For most projects I need your logo (or we create one), brand colours, content and text, images, and details about your business goals. Don't worry if you don't have everything — I guide you through every step.</div>
+      </div>
+    </div>
+
+    <div class="faq-contact-box" data-aos="fade-left" data-aos-delay="150">
+      <h3>Still Have Questions?</h3>
+      <p>Send me a message and I'll get back to you within a few hours, typically much faster during business hours.</p>
+      <div class="contact-row">
+        <div class="contact-ico">&#128241;</div>
+        <div>
+          <label>WhatsApp / Call</label>
+          <a href="https://wa.me/2349015389221" target="_blank" rel="noopener">+234 901 538 9221</a>
+        </div>
+      </div>
+      <div class="contact-row">
+        <div class="contact-ico">&#128140;</div>
+        <div>
+          <label>Email</label>
+          <a href="mailto:davidakpan105@gmail.com">davidakpan105@gmail.com</a>
+        </div>
+      </div>
+      <div style="margin-top:2rem">
+        <a href="https://wa.me/2349015389221?text=Hello%20David%2C%20I%20have%20a%20question%20about%20a%20project" target="_blank" rel="noopener" class="btn-primary" style="width:100%;justify-content:center">Message on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA BANNER ===================== -->
+<section id="cta-banner" data-aos="fade-up">
+  <h2>Ready to Grow Your Business Online?</h2>
+  <p>Let's build a website that works as hard as you do. Book a free consultation today and get a detailed quote within 24 hours.</p>
+  <div class="cta-banner-btns">
+    <a href="#booking" class="btn-primary">Get a Free Quote</a>
+    <a href="https://wa.me/2349015389221?text=Hello%20David%2C%20I%20would%20like%20to%20discuss%20a%20project" target="_blank" rel="noopener" class="btn-outline-white">WhatsApp Me Now</a>
+  </div>
+</section>
+
+<!-- ===================== WHATSAPP BOOKING ===================== -->
+<section id="booking" class="section section--off" data-aos="fade-up">
+  <span class="tag">Book a Session</span>
+  <h2 class="section-title">Let's Start Your Project</h2>
+  <p class="section-sub">Fill in the form and your details will be sent directly to my WhatsApp. I respond within hours, usually much sooner.</p>
+
+  <div class="booking-grid">
+    <div class="booking-form-wrap" data-aos="fade-right" data-aos-delay="100">
+      <h3>Send a Project Brief</h3>
+      <p class="form-sub">Takes 2 minutes. No commitment required.</p>
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" id="fname" placeholder="Your first name" />
+        </div>
+        <div class="form-group">
+          <label>Last Name</label>
+          <input type="text" id="lname" placeholder="Your last name" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" id="bemail" placeholder="your@email.com" />
+      </div>
+      <div class="form-group">
+        <label>Phone / WhatsApp</label>
+        <input type="tel" id="bphone" placeholder="+234 ..." />
+      </div>
+      <div class="form-group">
+        <label>Service Required</label>
+        <select id="bservice">
+          <option value="">Select a service...</option>
+          <option>Custom Website Design</option>
+          <option>E-Commerce Store</option>
+          <option>Website Redesign</option>
+          <option>WordPress Website</option>
+          <option>SEO Optimisation</option>
+          <option>Website Maintenance</option>
+          <option>UI/UX &amp; Branding</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Budget Range</label>
+        <select id="bbudget">
+          <option value="">Select budget range...</option>
+          <option>Under &#8358;50,000</option>
+          <option>&#8358;50,000 - &#8358;100,000</option>
+          <option>&#8358;100,000 - &#8358;250,000</option>
+          <option>&#8358;250,000 - &#8358;500,000</option>
+          <option>Above &#8358;500,000</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Tell Me About Your Project</label>
+        <textarea id="bmessage" placeholder="Describe your project, goals, timeline, and any specific requirements..."></textarea>
+      </div>
+      <button class="wa-submit" onclick="sendToWhatsApp()">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        Send via WhatsApp
+      </button>
+    </div>
+
+    <div class="booking-info-wrap" data-aos="fade-left" data-aos-delay="150">
+      <h3>What Happens Next?</h3>
+      <p>After you submit, I receive your brief instantly on WhatsApp and reach out within a few hours to schedule your free discovery call.</p>
+      <div class="booking-steps">
+        <div class="b-step">
+          <div class="b-num">1</div>
+          <div><h4>Submit the Form</h4><p>Your brief arrives on my WhatsApp instantly. No waiting for email replies.</p></div>
+        </div>
+        <div class="b-step">
+          <div class="b-num">2</div>
+          <div><h4>Free Discovery Call</h4><p>We schedule a 30-minute call to discuss your vision, goals, and timeline.</p></div>
+        </div>
+        <div class="b-step">
+          <div class="b-num">3</div>
+          <div><h4>Receive Your Proposal</h4><p>Within 24 hours you receive a detailed quote with timeline and deliverables.</p></div>
+        </div>
+        <div class="b-step">
+          <div class="b-num">4</div>
+          <div><h4>We Build Your Vision</h4><p>Once you approve the proposal, we begin building your website immediately.</p></div>
+        </div>
+      </div>
+      <div class="direct-contact">
+        <small>Prefer to reach out directly?</small>
+        <a href="https://wa.me/2349015389221" target="_blank" rel="noopener">+234 901 538 9221</a>
+        <a href="mailto:davidakpan105@gmail.com">davidakpan105@gmail.com</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="footer-grid">
+    <div class="f-brand">
+      <span class="f-brand-logo">David<span>.</span></span>
+      <p>Professional web developer based in Nigeria, delivering high-performance websites that help businesses grow and succeed online.</p>
+      <div class="f-socials">
+        <a href="https://wa.me/2349015389221" target="_blank" rel="noopener" class="f-soc" aria-label="WhatsApp">&#128172;</a>
+        <a href="mailto:davidakpan105@gmail.com" class="f-soc" aria-label="Email">&#128140;</a>
+        <a href="#" class="f-soc" aria-label="LinkedIn">&#128101;</a>
+        <a href="#" class="f-soc" aria-label="Twitter/X">&#128038;</a>
+      </div>
+    </div>
+    <div class="f-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Custom Website Design</a></li>
+        <li><a href="#services">E-Commerce Stores</a></li>
+        <li><a href="#services">WordPress Development</a></li>
+        <li><a href="#services">SEO Optimisation</a></li>
+        <li><a href="#services">Website Maintenance</a></li>
+        <li><a href="#services">UI/UX &amp; Branding</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">My Projects</a></li>
+        <li><a href="#languages">Tech Stack</a></li>
+        <li><a href="#reviews">Client Reviews</a></li>
+        <li><a href="#why-website">Why You Need a Website</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="https://wa.me/2349015389221" target="_blank" rel="noopener">WhatsApp: +234 901 538 9221</a></li>
+        <li><a href="mailto:davidakpan105@gmail.com">davidakpan105@gmail.com</a></li>
+        <li><a href="#booking">Book a Free Call</a></li>
+        <li><a href="#booking">Get a Quote</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 David Akpan. All rights reserved.</p>
+    <p>Built with precision &amp; purpose.</p>
+  </div>
+</footer>
+
+<!-- ===================== EXTERNAL JS ===================== -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>
